@@ -1,22 +1,6 @@
 {
-  "updated": "2026-11-29T08:04:53.343589+00:00",
+  "updated": "2026-11-29T17:15:49.622961+00:00",
   "news": [
-    {
-      "title": "Test Pebble Index 01 : une bague pour prendre des notes à l’aide d’IA",
-      "link": "https://www.zdnet.fr/guide-achat/test-pebble-index-01-une-bague-pour-prendre-des-notes-a-laide-dia-508766.htm#xtor=123456",
-      "date": "ven, 27 Nov 2026 22:00:33 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Linux pratique : essayez cette distribution légère KaOS Linux 2026.11",
-      "link": "https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=123456",
-      "date": "ven, 27 Nov 2026 18:33:43 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
     {
       "title": "Antivirus TPE : quelle offre choisir ?",
       "link": "https://www.zdnet.fr/guide-achat/antivirus-tpe-quelle-offre-choisir-508270.htm#xtor=123456",
@@ -34,17 +18,33 @@
       "sources_count": 3
     },
     {
-      "title": "J'ai testé Claude Sheets sur trois tâches, et ça m'a permis de gagner des heures de travail, en seulement 10 minutes",
-      "link": "https://www.zdnet.fr/pratique/jai-teste-claude-sheets-sur-trois-taches-et-ca-ma-permis-de-gagner-des-heures-de-travail-en-seulement-10-minutes-508834.htm#xtor=123456",
-      "date": "sam, 28 Nov 2026 10:24:49 +0100",
+      "title": "Testées à 41 °C, l’Oukitel RT10 5G tient 32 h face à Samsung, Dell et Getac",
+      "link": "https://www.zdnet.fr/guide-achat/testees-a-41-c-loukitel-rt10-5g-tient-32-h-face-a-samsung-dell-et-getac-508844.htm#xtor=123456",
+      "date": "dim, 29 Nov 2026 15:00:49 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Test de l'iPad Mini (2026) : l'écran OLED est superbe, mais une autre fonction m'a conquis",
-      "link": "https://www.zdnet.fr/guide-achat/test-de-lipad-mini-2026-lecran-oled-est-grand-mais-cest-une-autre-fonctionnalite-qui-ma-convaincu-508670.htm#xtor=123456",
-      "date": "sam, 28 Nov 2026 09:01:04 +0100",
+      "title": "Comment supprimer complètement l'IA Copilot de Windows 11 en 6 étapes",
+      "link": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=123456",
+      "date": "dim, 29 Nov 2026 14:03:02 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Nous avons testé 8 paires d'écouteurs dans notre laboratoire, voici le meilleur côté réduction active du bruit (ANC)",
+      "link": "https://www.zdnet.fr/guide-achat/nous-avons-teste-8-paires-decouteurs-dans-notre-laboratoire-voici-le-meilleur-cote-reduction-active-du-bruit-anc-508838.htm#xtor=123456",
+      "date": "dim, 29 Nov 2026 10:36:43 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Test de l'Apple iMac M6 : votre meilleur tout-en-un Apple, à condition de choisir les options supérieures",
+      "link": "https://www.zdnet.fr/guide-achat/test-de-limac-m6-dapple-le-meilleur-choix-parmi-les-ordinateurs-tout-en-un-dapple-508780.htm#xtor=123456",
+      "date": "dim, 29 Nov 2026 09:00:42 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
