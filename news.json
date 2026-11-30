@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:56:51.829817+00:00",
+  "updated": "2026-11-30T16:27:40.326045+00:00",
   "news": [
     {
       "title": "Antivirus TPE : quelle offre choisir ?",
@@ -50,9 +50,25 @@
       "sources_count": 3
     },
     {
-      "title": "L’IA redistribue les cartes entre éditeurs de logiciels et cabinets de conseil",
-      "link": "https://www.silicon.fr/business-1367/lia-redistribue-les-cartes-entre-editeurs-de-logiciels-et-cabinets-de-conseil-230700",
-      "date": "Thu, 26 Nov 2026 15:04:40 +0000",
+      "title": "Apple vs OpenAI : les raisons d’un conflit qui prend de l’ampleur",
+      "link": "https://www.silicon.fr/business-1367/apple-vs-openai-les-raisons-dun-conflit-qui-prend-de-lampleur-230736",
+      "date": "Mon, 30 Nov 2026 13:50:32 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "La cryptographie à l’épreuve de l’IA : la tension monte dans l’écosystème",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cryptographie-ia-tension-ecosysteme-230725",
+      "date": "Mon, 30 Nov 2026 11:33:13 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Europe : 1 570 milliards $ de dépenses IT en 2027",
+      "link": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
+      "date": "Mon, 30 Nov 2026 09:57:47 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -77,22 +93,6 @@
       "title": "L’IA générative récompense ceux qui osent se réorganiser",
       "link": "https://www.silicon.fr/data-ia-1372/lia-generative-recompense-ceux-qui-osent-se-reorganiser-230714",
       "date": "Fri, 27 Nov 2026 12:00:39 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Numérique de l’État : la DITSP absorbe une partie de la DINUM",
-      "link": "https://www.silicon.fr/business-1367/numerique-de-letat-la-ditsp-absorbe-une-partie-de-la-dinum-230712",
-      "date": "Fri, 27 Nov 2026 11:34:29 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Entrepôts de données de santé : la Cour des comptes pointe un déploiement sans stratégie claire",
-      "link": "https://www.silicon.fr/uncategorized/entrepots-de-donnees-de-sante-la-cour-des-comptes-pointe-un-deploiement-sans-strategie-claire-230710",
-      "date": "Fri, 27 Nov 2026 09:54:08 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
