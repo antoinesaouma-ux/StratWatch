@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-01T07:24:13.268045+00:00",
+  "updated": "2026-12-02T05:09:19.724886+00:00",
   "news": [
+    {
+      "title": "Test Ugreen Nexode Air 65W : un chargeur puissant et plus fin qu’un portefeuille",
+      "link": "https://www.zdnet.fr/guide-achat/test-ugreen-nexode-air-65w-un-chargeur-assez-puissant-et-plus-fin-quun-portefeuille-508911.htm#xtor=123456",
+      "date": "mar, 01 Déc 2026 22:00:20 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Sécurité pratique : renforcez la protection de votre compte 1Password ou d’autres concurrents",
+      "link": "https://www.zdnet.fr/pratique/securite-pratique-renforcez-la-protection-de-votre-compte-1password-ou-dautres-concurrents-508966.htm#xtor=123456",
+      "date": "mar, 01 Déc 2026 18:01:33 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "L'iPhone Duo n'a pas réussi à remplacer mon iPhone 18 Pro, même si j'ai essayé",
+      "link": "https://www.zdnet.fr/guide-achat/liphone-duo-na-pas-reussi-a-remplacer-mon-iphone-18-pro-meme-si-jai-essaye-509069.htm#xtor=123456",
+      "date": "mar, 01 Déc 2026 10:15:24 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Test Coros Vertix 4 : la torche LED latérale est l’un de ses points forts",
       "link": "https://www.zdnet.fr/guide-achat/test-coros-vertix-4-la-torche-led-laterale-est-lun-de-ses-points-forts-508866.htm#xtor=123456",
@@ -26,26 +50,42 @@
       "sources_count": 3
     },
     {
-      "title": "Linux pratique : essayez EnigmarsOS, une distribution axée sur les performances",
-      "link": "https://www.zdnet.fr/pratique/linux-pratique-essayez-enigmarsos-une-distribution-axee-sur-les-performances-508871.htm#xtor=123456",
-      "date": "lun, 30 Nov 2026 18:03:05 +0100",
-      "source": "ZDNet FR",
+      "title": "Dans les espaces de travail IA, la bureautique collaborative se banalise",
+      "link": "https://www.silicon.fr/workspace-1376/aws-quick-bureautique-collaborative-230757",
+      "date": "Tue, 01 Dec 2026 17:32:46 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Testées à 41 °C, l’Oukitel RT10 5G tient 32 h face à Samsung, Dell et Getac",
-      "link": "https://www.zdnet.fr/guide-achat/testees-a-41-c-loukitel-rt10-5g-tient-32-h-face-a-samsung-dell-et-getac-508844.htm#xtor=123456",
-      "date": "dim, 29 Nov 2026 15:00:49 +0100",
-      "source": "ZDNet FR",
+      "title": "IoT : Mirai, routeurs et vieilles failles, le trio qui nourrit la hausse des attaques en 2026",
+      "link": "https://www.silicon.fr/cybersecurite-1371/iot-mirai-routeurs-et-vieilles-failles-le-trio-qui-nourrit-la-hausse-des-attaques-en-2026-230766",
+      "date": "Tue, 01 Dec 2026 16:41:08 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Comment supprimer complètement l'IA Copilot de Windows 11 en 6 étapes",
-      "link": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=123456",
-      "date": "dim, 29 Nov 2026 14:03:02 +0100",
-      "source": "ZDNet FR",
+      "title": "Nvidia : Jensen Huang plaide sa cause à huis clos devant les élus américains",
+      "link": "https://www.silicon.fr/business-1367/nvidia-jensen-huang-plaide-sa-cause-a-huis-clos-devant-les-elus-americains-230758",
+      "date": "Tue, 01 Dec 2026 16:00:44 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Anthropic ouvre une brèche dans la cryptographie post-quantique",
+      "link": "https://www.silicon.fr/cybersecurite-1371/anthropic-cryptographie-post-quantique-230749",
+      "date": "Tue, 01 Dec 2026 12:22:34 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "IA : Accenture reprend l’activité d’ingénierie de Volkswagen",
+      "link": "https://www.silicon.fr/business-1367/ia-accenture-reprend-lactivite-dingenierie-de-volkswagen-230752",
+      "date": "Tue, 01 Dec 2026 12:00:34 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
@@ -53,46 +93,6 @@
       "title": "Sur une ligne de fracture, les SIEM prennent nettement le pli de l’IA",
       "link": "https://www.silicon.fr/cybersecurite-1371/siem-magic-quadrant-2026-230744",
       "date": "Mon, 30 Nov 2026 17:09:44 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Apple vs OpenAI : les raisons d’un conflit qui prend de l’ampleur",
-      "link": "https://www.silicon.fr/business-1367/apple-vs-openai-les-raisons-dun-conflit-qui-prend-de-lampleur-230736",
-      "date": "Mon, 30 Nov 2026 13:50:32 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "La cryptographie à l’épreuve de l’IA : la tension monte dans l’écosystème",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cryptographie-ia-tension-ecosysteme-230725",
-      "date": "Mon, 30 Nov 2026 11:33:13 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Europe : 1 570 milliards $ de dépenses IT en 2027",
-      "link": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
-      "date": "Mon, 30 Nov 2026 09:57:47 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "SAP piraté : GitHub au cœur d’un incident de sécurité",
-      "link": "https://www.silicon.fr/cybersecurite-1371/sap-pirate-github-au-coeur-dun-incident-de-securite-230722",
-      "date": "Fri, 27 Nov 2026 15:02:20 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Cybersécurité : les petites communes sont plus lucides mais peu outillées",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-les-petites-communes-sont-plus-lucides-mais-peu-outillees-230719",
-      "date": "Fri, 27 Nov 2026 13:48:20 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
