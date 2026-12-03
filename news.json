@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-02T05:09:19.724886+00:00",
+  "updated": "2026-12-03T05:50:00.184048+00:00",
   "news": [
+    {
+      "title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
+      "link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=123456",
+      "date": "mer, 02 Déc 2026 22:02:25 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Test Thermal Master P3 Lite : une petite caméra thermique efficace pour votre smartphone",
+      "link": "https://www.zdnet.fr/guide-achat/test-thermal-master-p3-lite-une-petite-camera-thermique-efficace-pour-votre-smartphone-509006.htm#xtor=123456",
+      "date": "mer, 02 Déc 2026 18:02:50 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Changer d’hébergeur sans perdre ses e-mails professionnels : quelle offre choisir ?",
+      "link": "https://www.zdnet.fr/guide-achat/changer-dhebergeur-sans-perdre-ses-e-mails-professionnels-quelle-offre-choisir-508982.htm#xtor=123456",
+      "date": "mer, 02 Déc 2026 14:30:32 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
+      "link": "https://www.zdnet.fr/pratique/pourquoi-jai-abandonne-mon-gestionnaire-de-mots-de-passe-dans-le-cloud-au-profit-dune-application-locale-509074.htm#xtor=123456",
+      "date": "mer, 02 Déc 2026 12:09:06 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Test Ugreen Nexode Air 65W : un chargeur puissant et plus fin qu’un portefeuille",
       "link": "https://www.zdnet.fr/guide-achat/test-ugreen-nexode-air-65w-un-chargeur-assez-puissant-et-plus-fin-quun-portefeuille-508911.htm#xtor=123456",
@@ -18,81 +50,49 @@
       "sources_count": 3
     },
     {
-      "title": "L'iPhone Duo n'a pas réussi à remplacer mon iPhone 18 Pro, même si j'ai essayé",
-      "link": "https://www.zdnet.fr/guide-achat/liphone-duo-na-pas-reussi-a-remplacer-mon-iphone-18-pro-meme-si-jai-essaye-509069.htm#xtor=123456",
-      "date": "mar, 01 Déc 2026 10:15:24 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Test Coros Vertix 4 : la torche LED latérale est l’un de ses points forts",
-      "link": "https://www.zdnet.fr/guide-achat/test-coros-vertix-4-la-torche-led-laterale-est-lun-de-ses-points-forts-508866.htm#xtor=123456",
-      "date": "lun, 30 Nov 2026 22:01:51 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "J'ai utilisé Claude pour créer une application professionnelle sur mesure en seulement 2 heures, et voici comment vous pouvez en faire autant",
-      "link": "https://www.zdnet.fr/pratique/jai-utilise-claude-pour-creer-une-application-professionnelle-sur-mesure-en-seulement-2-heures-et-voici-comment-vous-pouvez-en-faire-autant-508938.htm#xtor=123456",
-      "date": "lun, 30 Nov 2026 19:22:47 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "L'IA provoque un « choc du futur » pour les entreprises : 5 façons de s'y adapter dès aujourd'hui",
-      "link": "https://www.zdnet.fr/pratique/lia-provoque-un-choc-du-futur-pour-les-entreprises-5-facons-de-sy-adapter-des-aujourdhui-508935.htm#xtor=123456",
-      "date": "lun, 30 Nov 2026 19:05:17 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Dans les espaces de travail IA, la bureautique collaborative se banalise",
-      "link": "https://www.silicon.fr/workspace-1376/aws-quick-bureautique-collaborative-230757",
-      "date": "Tue, 01 Dec 2026 17:32:46 +0000",
+      "title": "De la conception à la destination, comment Amazon a orienté son LLM Ergo",
+      "link": "https://www.silicon.fr/data-ia-1372/amazon-ergo-230800",
+      "date": "Wed, 02 Dec 2026 16:51:30 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "IoT : Mirai, routeurs et vieilles failles, le trio qui nourrit la hausse des attaques en 2026",
-      "link": "https://www.silicon.fr/cybersecurite-1371/iot-mirai-routeurs-et-vieilles-failles-le-trio-qui-nourrit-la-hausse-des-attaques-en-2026-230766",
-      "date": "Tue, 01 Dec 2026 16:41:08 +0000",
+      "title": "Discovery Loop : Jeff Dean lève 1,2 milliard $ pour automatiser la recherche scientifique",
+      "link": "https://www.silicon.fr/business-1367/discovery-loop-jeff-dean-leve-12-milliard-pour-automatiser-la-recherche-scientifique-230818",
+      "date": "Wed, 02 Dec 2026 16:27:27 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Nvidia : Jensen Huang plaide sa cause à huis clos devant les élus américains",
-      "link": "https://www.silicon.fr/business-1367/nvidia-jensen-huang-plaide-sa-cause-a-huis-clos-devant-les-elus-americains-230758",
-      "date": "Tue, 01 Dec 2026 16:00:44 +0000",
+      "title": "Pourquoi l’IA repère les pannes de stockage mais pas leur cause",
+      "link": "https://www.silicon.fr/data-ia-1372/scality-et-inria-lia-repere-les-pannes-de-stockage-pas-leur-230802",
+      "date": "Wed, 02 Dec 2026 15:58:19 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Anthropic ouvre une brèche dans la cryptographie post-quantique",
-      "link": "https://www.silicon.fr/cybersecurite-1371/anthropic-cryptographie-post-quantique-230749",
-      "date": "Tue, 01 Dec 2026 12:22:34 +0000",
+      "title": "Électronique 2035 : le Gouvernement mise sur une « IA sobre »",
+      "link": "https://www.silicon.fr/business-1367/electronique-2035-le-gouvernement-mise-sur-une-ia-sobre-230806",
+      "date": "Wed, 02 Dec 2026 15:26:30 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "IA : Accenture reprend l’activité d’ingénierie de Volkswagen",
-      "link": "https://www.silicon.fr/business-1367/ia-accenture-reprend-lactivite-dingenierie-de-volkswagen-230752",
-      "date": "Tue, 01 Dec 2026 12:00:34 +0000",
+      "title": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
+      "link": "https://www.silicon.fr/business-1367/cisco-et-thales-alenia-space-veulent-traiter-des-donnees-en-230804",
+      "date": "Wed, 02 Dec 2026 15:16:42 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Sur une ligne de fracture, les SIEM prennent nettement le pli de l’IA",
-      "link": "https://www.silicon.fr/cybersecurite-1371/siem-magic-quadrant-2026-230744",
-      "date": "Mon, 30 Nov 2026 17:09:44 +0000",
+      "title": "AWS étend le raisonnement automatisé au cadrage des agents IA",
+      "link": "https://www.silicon.fr/data-ia-1372/aws-raisonnement-automatise-230780",
+      "date": "Wed, 02 Dec 2026 13:49:47 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
