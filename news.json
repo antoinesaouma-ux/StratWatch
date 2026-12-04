@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T15:29:09.663003+00:00",
+  "updated": "2026-12-04T22:51:09.683048+00:00",
   "news": [
+    {
+      "title": "IA pratique : 42 % des publications sur LinkedIn seraient générées par l'intelligence artificielle et voici comment vous pouvez le détecter vous-même",
+      "link": "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=123456",
+      "date": "ven, 04 Déc 2026 22:05:07 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Test System76 Thelio Prime : découvrez l'ordinateur Linux venu d'ailleurs",
+      "link": "https://www.zdnet.fr/guide-achat/test-system76-thelio-prime-un-ordinateur-de-bureau-linux-compact-et-puissant-509215.htm#xtor=123456",
+      "date": "ven, 04 Déc 2026 18:05:22 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
       "link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=123456",
@@ -18,22 +34,6 @@
       "sources_count": 3
     },
     {
-      "title": "Changer d’hébergeur sans perdre ses e-mails professionnels : quelle offre choisir ?",
-      "link": "https://www.zdnet.fr/guide-achat/changer-dhebergeur-sans-perdre-ses-e-mails-professionnels-quelle-offre-choisir-508982.htm#xtor=123456",
-      "date": "mer, 02 Déc 2026 14:30:32 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
-      "link": "https://www.zdnet.fr/pratique/pourquoi-jai-abandonne-mon-gestionnaire-de-mots-de-passe-dans-le-cloud-au-profit-dune-application-locale-509074.htm#xtor=123456",
-      "date": "mer, 02 Déc 2026 12:09:06 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
       "title": "Point tech : comment distinguer vos câbles USB-C les uns des autres",
       "link": "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=123456",
       "date": "jeu, 03 Déc 2026 22:03:24 +0100",
@@ -46,6 +46,30 @@
       "link": "https://www.zdnet.fr/pratique/linux-pratique-premier-avis-sur-pop_os-26-04-509156.htm#xtor=123456",
       "date": "jeu, 03 Déc 2026 19:36:16 +0100",
       "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme",
+      "link": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
+      "date": "Fri, 04 Dec 2026 15:58:11 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
+      "date": "Fri, 04 Dec 2026 15:45:21 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "L’École polytechnique et Bank of America lancent une chaire d’IA en finance",
+      "link": "https://www.silicon.fr/emploi-formation-1373/l-ecole-polytechnique-et-bank-of-america-lancent-une-chaire-230890",
+      "date": "Fri, 04 Dec 2026 15:28:56 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
@@ -69,30 +93,6 @@
       "title": "Le coût caché des langues dans les déploiements internationaux d’IA",
       "link": "https://www.silicon.fr/data-ia-1372/le-cout-cache-des-langues-dans-les-deploiements-internationaux-dia-230876",
       "date": "Fri, 04 Dec 2026 11:30:39 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "F5 va racheter Zenity 700 millions $ pour sécuriser les agents IA",
-      "link": "https://www.silicon.fr/business-1367/f5-va-racheter-zenity-700-millions-pour-securiser-les-agents-230872",
-      "date": "Fri, 04 Dec 2026 10:26:43 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "L’IA en tête des budgets IT, mais 6 % en mesurent la valeur",
-      "link": "https://www.silicon.fr/data-ia-1372/pwc-l-ia-en-tete-des-budgets-it-mais-6-en-mesurent-la-valeur-230866",
-      "date": "Fri, 04 Dec 2026 09:54:25 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Salesforce relève son objectif annuel après un trimestre à +13 %",
-      "link": "https://www.silicon.fr/business-1367/salesforce-releve-son-objectif-annuel-apres-un-trimestre-230856",
-      "date": "Fri, 04 Dec 2026 09:45:52 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
