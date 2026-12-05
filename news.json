@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:49:34.644107+00:00",
+  "updated": "2026-12-05T20:59:58.932938+00:00",
   "news": [
     {
       "title": "IA pratique : 42 % des publications sur LinkedIn seraient générées par l'intelligence artificielle et voici comment vous pouvez le détecter vous-même",
@@ -13,6 +13,14 @@
       "title": "Test System76 Thelio Prime : découvrez l'ordinateur Linux venu d'ailleurs",
       "link": "https://www.zdnet.fr/guide-achat/test-system76-thelio-prime-un-ordinateur-de-bureau-linux-compact-et-puissant-509215.htm#xtor=123456",
       "date": "ven, 04 Déc 2026 18:05:22 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Apple Watch Ultra 4 : après deux mois, pourquoi elle a remplacé tous mes autres trackers",
+      "link": "https://www.zdnet.fr/guide-achat/lapple-watch-ultra-4-a-rendu-mes-autres-appareils-de-suivi-de-sante-obsoletes-voici-comment-je-lutilise-509240.htm#xtor=123456",
+      "date": "sam, 05 Déc 2026 14:01:39 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -37,14 +45,6 @@
       "title": "10 réglages par défaut de Windows 11 que je modifie à chaque nouvelle installation, et pourquoi",
       "link": "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm#xtor=123456",
       "date": "sam, 05 Déc 2026 09:03:07 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Point tech : comment distinguer vos câbles USB-C les uns des autres",
-      "link": "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=123456",
-      "date": "jeu, 03 Déc 2026 22:03:24 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
