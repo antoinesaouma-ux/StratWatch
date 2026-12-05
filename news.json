@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:56:39.167822+00:00",
+  "updated": "2026-12-05T12:49:34.644107+00:00",
   "news": [
     {
       "title": "IA pratique : 42 % des publications sur LinkedIn seraient générées par l'intelligence artificielle et voici comment vous pouvez le détecter vous-même",
@@ -18,17 +18,25 @@
       "sources_count": 3
     },
     {
-      "title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
-      "link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=123456",
-      "date": "mer, 02 Déc 2026 22:02:25 +0100",
+      "title": "Test Motorola Signature 27 : l'Android le plus ambitieux que j'aie testé, mais à un prix élevé",
+      "link": "https://www.zdnet.fr/guide-achat/test-motorola-signature-27-landroid-le-plus-ambitieux-que-jaie-teste-mais-a-un-prix-eleve-509339.htm#xtor=123456",
+      "date": "sam, 05 Déc 2026 12:41:07 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Test Thermal Master P3 Lite : une petite caméra thermique efficace pour votre smartphone",
-      "link": "https://www.zdnet.fr/guide-achat/test-thermal-master-p3-lite-une-petite-camera-thermique-efficace-pour-votre-smartphone-509006.htm#xtor=123456",
-      "date": "mer, 02 Déc 2026 18:02:50 +0100",
+      "title": "Test Ugreen MagFlow Air : ma batterie externe préférée pour les longues journées de voyage, voici pourquoi",
+      "link": "https://www.zdnet.fr/guide-achat/test-ugreen-magflow-air-ma-batterie-externe-preferee-pour-les-longues-journees-de-voyage-voici-pourquoi-509336.htm#xtor=123456",
+      "date": "sam, 05 Déc 2026 11:26:18 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "10 réglages par défaut de Windows 11 que je modifie à chaque nouvelle installation, et pourquoi",
+      "link": "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm#xtor=123456",
+      "date": "sam, 05 Déc 2026 09:03:07 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -37,14 +45,6 @@
       "title": "Point tech : comment distinguer vos câbles USB-C les uns des autres",
       "link": "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=123456",
       "date": "jeu, 03 Déc 2026 22:03:24 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Linux pratique : premier avis sur Pop!_OS 26.04",
-      "link": "https://www.zdnet.fr/pratique/linux-pratique-premier-avis-sur-pop_os-26-04-509156.htm#xtor=123456",
-      "date": "jeu, 03 Déc 2026 19:36:16 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
