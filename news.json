@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-06T02:07:27.216784+00:00",
+  "updated": "2026-12-06T11:05:19.953616+00:00",
   "news": [
-    {
-      "title": "IA pratique : 42 % des publications sur LinkedIn seraient générées par l'intelligence artificielle et voici comment vous pouvez le détecter vous-même",
-      "link": "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=123456",
-      "date": "ven, 04 Déc 2026 22:05:07 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Test System76 Thelio Prime : découvrez l'ordinateur Linux venu d'ailleurs",
-      "link": "https://www.zdnet.fr/guide-achat/test-system76-thelio-prime-un-ordinateur-de-bureau-linux-compact-et-puissant-509215.htm#xtor=123456",
-      "date": "ven, 04 Déc 2026 18:05:22 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
     {
       "title": "Apple Watch Ultra 4 : après deux mois, pourquoi elle a remplacé tous mes autres trackers",
       "link": "https://www.zdnet.fr/guide-achat/lapple-watch-ultra-4-a-rendu-mes-autres-appareils-de-suivi-de-sante-obsoletes-voici-comment-je-lutilise-509240.htm#xtor=123456",
@@ -45,6 +29,22 @@
       "title": "10 réglages par défaut de Windows 11 que je modifie à chaque nouvelle installation, et pourquoi",
       "link": "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm#xtor=123456",
       "date": "sam, 05 Déc 2026 09:03:07 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "J'ai testé le navigateur Dia : il surpasse l'outil Gemini intégré à Chrome sur un point essentiel",
+      "link": "https://www.zdnet.fr/guide-achat/jai-teste-le-navigateur-dia-il-surpasse-loutil-gemini-integre-a-chrome-sur-un-point-essentiel-509328.htm#xtor=123456",
+      "date": "dim, 06 Déc 2026 10:43:36 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Nothing Headphone (1) Pro : un casque audio qui défie Sony et Bose par le design",
+      "link": "https://www.zdnet.fr/guide-achat/jai-teste-les-nouveaux-ecouteurs-pro-de-nothing-ils-apportent-une-touche-de-fantaisie-sur-le-marche-grace-a-leurs-fonctionnalites-originales-509286.htm#xtor=123456",
+      "date": "dim, 06 Déc 2026 09:01:50 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
