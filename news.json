@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-07T10:41:17.594479+00:00",
+  "updated": "2026-12-08T00:08:13.363408+00:00",
   "news": [
     {
-      "title": "Apple Watch Ultra 4 : après deux mois, pourquoi elle a remplacé tous mes autres trackers",
-      "link": "https://www.zdnet.fr/guide-achat/lapple-watch-ultra-4-a-rendu-mes-autres-appareils-de-suivi-de-sante-obsoletes-voici-comment-je-lutilise-509240.htm#xtor=123456",
-      "date": "sam, 05 Déc 2026 14:01:39 +0100",
+      "title": "Test Baseus PicoGo AM72 : enfin une batterie autonome bien conçue pour voyager avec l’iPhone Duo",
+      "link": "https://www.zdnet.fr/guide-achat/test-baseus-picogo-am72-enfin-une-batterie-autonome-bien-concue-pour-voyager-avec-liphone-duo-509342.htm#xtor=123456",
+      "date": "lun, 07 Déc 2026 22:00:31 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Test Motorola Signature 27 : l'Android le plus ambitieux que j'aie testé, mais à un prix élevé",
-      "link": "https://www.zdnet.fr/guide-achat/test-motorola-signature-27-landroid-le-plus-ambitieux-que-jaie-teste-mais-a-un-prix-eleve-509339.htm#xtor=123456",
-      "date": "sam, 05 Déc 2026 12:41:07 +0100",
+      "title": "Ordinateur pratique : comment utiliser deux systèmes d'exploitation sur un même PC",
+      "link": "https://www.zdnet.fr/pratique/ordinateur-pratique-comment-utiliser-deux-systemes-dexploitation-sur-un-meme-pc-509324.htm#xtor=123456",
+      "date": "lun, 07 Déc 2026 18:15:36 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -50,49 +50,49 @@
       "sources_count": 3
     },
     {
+      "title": "SpaceX et Tesla renoncent, pour l’instant, à fusionner",
+      "link": "https://www.silicon.fr/business-1367/spacex-et-tesla-renoncent-pour-linstant-a-fusionner-230923",
+      "date": "Mon, 07 Dec 2026 16:35:44 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "En 2026, Slackbot a fait sa mue agentique",
+      "link": "https://www.silicon.fr/data-ia-1372/slackbot-agentique-230903",
+      "date": "Mon, 07 Dec 2026 15:51:59 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Comment AWS veut orchestrer la sécurité des agents IA",
+      "link": "https://www.silicon.fr/cybersecurite-1371/comment-aws-veut-orchestrer-la-securite-des-agents-ia-230912",
+      "date": "Mon, 07 Dec 2026 13:35:56 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "IA : Workday lance un collectif pour repenser les postes juniors",
+      "link": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
+      "date": "Mon, 07 Dec 2026 11:22:27 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Post-quantique : Cloudflare avance sa migration complète à 2027",
+      "link": "https://www.silicon.fr/cybersecurite-1371/post-quantique-cloudflare-avance-sa-migration-complete-a-230900",
+      "date": "Mon, 07 Dec 2026 11:05:00 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
       "title": "L’IA mathématicienne fragilise aussi la cryptographie classique",
       "link": "https://www.silicon.fr/cybersecurite-1371/ia-cryptographie-ecc-256-230897",
       "date": "Mon, 07 Dec 2026 10:04:45 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Virtualisation : Nutanix donne à son tour une impulsion en entrée de gamme",
-      "link": "https://www.silicon.fr/cloud-1370/nutanix-element-230885",
-      "date": "Fri, 04 Dec 2026 15:58:11 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
-      "date": "Fri, 04 Dec 2026 15:45:21 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "L’École polytechnique et Bank of America lancent une chaire d’IA en finance",
-      "link": "https://www.silicon.fr/emploi-formation-1373/l-ecole-polytechnique-et-bank-of-america-lancent-une-chaire-230890",
-      "date": "Fri, 04 Dec 2026 15:28:56 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "RSSI 2030 : après les remparts, l’arbitrage",
-      "link": "https://www.silicon.fr/cybersecurite-1371/rssi-2030-apres-les-remparts-larbitrage-230884",
-      "date": "Fri, 04 Dec 2026 14:41:56 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Open source : les secteurs critiques en quête de plus de cohérence",
-      "link": "https://www.silicon.fr/open-source-1375/open-source-secteurs-critiques-230864",
-      "date": "Fri, 04 Dec 2026 13:33:00 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
