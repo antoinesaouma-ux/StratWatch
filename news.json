@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T11:27:00.724950+00:00",
+  "updated": "2026-12-08T22:44:17.747723+00:00",
   "news": [
+    {
+      "title": "Test ESR 25W Cyclone charging pad : ce chargeur sans fil préserve la batterie de votre smartphone",
+      "link": "https://www.zdnet.fr/guide-achat/test-esr-25w-cyclone-charging-pad-ce-chargeur-sans-fil-preserve-la-batterie-de-votre-smartphone-509457.htm#xtor=123456",
+      "date": "mar, 08 Déc 2026 22:00:50 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Tech pratique : comment choisir le bon câble USB-C en 7 étapes simples",
+      "link": "https://www.zdnet.fr/guide-achat/tech-pratique-comment-choisir-le-bon-cable-usb-c-en-7-etapes-simples-509426.htm#xtor=123456",
+      "date": "mar, 08 Déc 2026 18:32:03 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Test Baseus PicoGo AM72 : enfin une batterie autonome bien conçue pour voyager avec l’iPhone Duo",
       "link": "https://www.zdnet.fr/guide-achat/test-baseus-picogo-am72-enfin-une-batterie-autonome-bien-concue-pour-voyager-avec-liphone-duo-509342.htm#xtor=123456",
@@ -34,65 +50,49 @@
       "sources_count": 3
     },
     {
-      "title": "J'ai testé le navigateur Dia : il surpasse l'outil Gemini intégré à Chrome sur un point essentiel",
-      "link": "https://www.zdnet.fr/guide-achat/jai-teste-le-navigateur-dia-il-surpasse-loutil-gemini-integre-a-chrome-sur-un-point-essentiel-509328.htm#xtor=123456",
-      "date": "dim, 06 Déc 2026 10:43:36 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Nothing Headphone (1) Pro : un casque audio qui défie Sony et Bose par le design",
-      "link": "https://www.zdnet.fr/guide-achat/jai-teste-les-nouveaux-ecouteurs-pro-de-nothing-ils-apportent-une-touche-de-fantaisie-sur-le-marche-grace-a-leurs-fonctionnalites-originales-509286.htm#xtor=123456",
-      "date": "dim, 06 Déc 2026 09:01:50 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Présidentielle 2027 : Hexatrust et le Forum INCYBER veulent un Buy European Act",
-      "link": "https://www.silicon.fr/business-1367/cyber-2027-hexatrust-et-le-forum-incyber-veulent-un-buy-230937",
-      "date": "Tue, 08 Dec 2026 11:16:12 +0000",
+      "title": "Hashicorp atteint en plein CI/CD : gare aux releases vérolées",
+      "link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-compromission-230968",
+      "date": "Tue, 08 Dec 2026 17:21:08 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Après moins d’un an, Sopra Steria change à nouveau de directeur général",
-      "link": "https://www.silicon.fr/business-1367/sopra-steria-herve-forestier-230929",
-      "date": "Tue, 08 Dec 2026 08:17:11 +0000",
+      "title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
+      "link": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
+      "date": "Tue, 08 Dec 2026 15:28:22 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "SpaceX et Tesla renoncent, pour l’instant, à fusionner",
-      "link": "https://www.silicon.fr/business-1367/spacex-et-tesla-renoncent-pour-linstant-a-fusionner-230923",
-      "date": "Mon, 07 Dec 2026 16:35:44 +0000",
+      "title": "Cloud : l’UE soumet AWS et Azure au DMA",
+      "link": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963",
+      "date": "Tue, 08 Dec 2026 14:56:00 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "En 2026, Slackbot a fait sa mue agentique",
-      "link": "https://www.silicon.fr/data-ia-1372/slackbot-agentique-230903",
-      "date": "Mon, 07 Dec 2026 15:51:59 +0000",
+      "title": "Scénario AI 2027 : ce qui s’est vérifié jusque-là",
+      "link": "https://www.silicon.fr/data-ia-1372/ai-2027-230938",
+      "date": "Tue, 08 Dec 2026 14:54:11 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Comment AWS veut orchestrer la sécurité des agents IA",
-      "link": "https://www.silicon.fr/cybersecurite-1371/comment-aws-veut-orchestrer-la-securite-des-agents-ia-230912",
-      "date": "Mon, 07 Dec 2026 13:35:56 +0000",
+      "title": "Nextcloud Hub va intégrer Tchap et Visio",
+      "link": "https://www.silicon.fr/workspace-1376/nextcloud-hub-va-integrer-tchap-et-visio-les-outils-de-l-230959",
+      "date": "Tue, 08 Dec 2026 14:34:48 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "IA : Workday lance un collectif pour repenser les postes juniors",
-      "link": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
-      "date": "Mon, 07 Dec 2026 11:22:27 +0000",
+      "title": "AMD rachète Robotec.ai pour la simulation robotique",
+      "link": "https://www.silicon.fr/business-1367/ia-physique-amd-rachete-robotec-ai-pour-la-simulation-230950",
+      "date": "Tue, 08 Dec 2026 12:58:29 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
