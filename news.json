@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T07:17:17.570167+00:00",
+  "updated": "2026-12-09T22:53:15.975090+00:00",
   "news": [
+    {
+      "title": "Tech pratique : réduisez les risques d’incendie induits par les câbles USB endommagés en changeant quatre habitudes de recharge",
+      "link": "https://www.zdnet.fr/pratique/tech-pratique-reduisez-les-risques-dincendie-induits-par-les-cables-usb-endommages-en-changeant-quatre-habitudes-de-recharge-509535.htm#xtor=123456",
+      "date": "mer, 09 Déc 2026 18:00:05 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Test ESR 25W Cyclone charging pad : ce chargeur sans fil préserve la batterie de votre smartphone",
       "link": "https://www.zdnet.fr/guide-achat/test-esr-25w-cyclone-charging-pad-ce-chargeur-sans-fil-preserve-la-batterie-de-votre-smartphone-509457.htm#xtor=123456",
@@ -42,57 +50,49 @@
       "sources_count": 3
     },
     {
-      "title": "Nous avons testé en laboratoire les écrans 5K haut de gamme de Samsung et d’Alienware, et c’est le moins cher qui l’a emporté",
-      "link": "https://www.zdnet.fr/guide-achat/nous-avons-teste-en-laboratoire-les-ecrans-5k-haut-de-gamme-de-samsung-et-dalienware-et-cest-le-moins-cher-qui-la-emporte-509331.htm#xtor=123456",
-      "date": "dim, 06 Déc 2026 13:23:49 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Hashicorp atteint en plein CI/CD : gare aux releases vérolées",
-      "link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-compromission-230968",
-      "date": "Tue, 08 Dec 2026 17:21:08 +0000",
+      "title": "Moins de Mistral, plus de DeepSeek… OpenRouter, un mini-baromètre des usages de l’IA",
+      "link": "https://www.silicon.fr/data-ia-1372/openrouter-usages-ia-230999",
+      "date": "Wed, 09 Dec 2026 17:40:17 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
-      "link": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
-      "date": "Tue, 08 Dec 2026 15:28:22 +0000",
+      "title": "IBM et AWS montent une équipe commune pour déployer des agents IA",
+      "link": "https://www.silicon.fr/data-ia-1372/ibm-et-aws-montent-une-equipe-commune-pour-deployer-des-231005",
+      "date": "Wed, 09 Dec 2026 15:38:34 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Cloud : l’UE soumet AWS et Azure au DMA",
-      "link": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963",
-      "date": "Tue, 08 Dec 2026 14:56:00 +0000",
+      "title": "Google va installer un ordinateur quantique au MIT",
+      "link": "https://www.silicon.fr/business-1367/google-va-installer-un-ordinateur-quantique-au-mit-231000",
+      "date": "Wed, 09 Dec 2026 15:24:52 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Scénario AI 2027 : ce qui s’est vérifié jusque-là",
-      "link": "https://www.silicon.fr/data-ia-1372/ai-2027-230938",
-      "date": "Tue, 08 Dec 2026 14:54:11 +0000",
+      "title": "Patch Tuesday : Microsoft a corrigé 6 485 CVE en 2026, un record",
+      "link": "https://www.silicon.fr/cybersecurite-1371/patch-tuesday-microsoft-a-corrige-6-485-cve-en-2026-un-230996",
+      "date": "Wed, 09 Dec 2026 13:26:00 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Nextcloud Hub va intégrer Tchap et Visio",
-      "link": "https://www.silicon.fr/workspace-1376/nextcloud-hub-va-integrer-tchap-et-visio-les-outils-de-l-230959",
-      "date": "Tue, 08 Dec 2026 14:34:48 +0000",
+      "title": "France 2030 : 75 millions € pour OVHcloud, CloudTemple et Scaleway",
+      "link": "https://www.silicon.fr/cloud-1370/france-2030-75-millions-e-pour-ovhcloud-cloudtemple-et-scaleway-230989",
+      "date": "Wed, 09 Dec 2026 12:39:46 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "AMD rachète Robotec.ai pour la simulation robotique",
-      "link": "https://www.silicon.fr/business-1367/ia-physique-amd-rachete-robotec-ai-pour-la-simulation-230950",
-      "date": "Tue, 08 Dec 2026 12:58:29 +0000",
+      "title": "26 % des organisations veulent externaliser plus",
+      "link": "https://www.silicon.fr/business-1367/whitelane-research-26-des-organisations-veulent-externaliser-230986",
+      "date": "Wed, 09 Dec 2026 12:27:25 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
