@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-11T03:59:50.123782+00:00",
+  "updated": "2026-12-11T20:32:09.450395+00:00",
   "news": [
+    {
+      "title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
+      "link": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=123456",
+      "date": "ven, 11 Déc 2026 18:25:28 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "eSIM de voyage : comment recevoir vos codes de connexion par SMS à l’étranger ?",
+      "link": "https://www.zdnet.fr/guide-achat/esim-de-voyage-comment-recevoir-vos-codes-de-connexion-par-sms-a-letranger-509435.htm#xtor=123456",
+      "date": "ven, 11 Déc 2026 14:30:22 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Tech pratique : réduisez les risques d’incendie induits par les câbles USB endommagés en changeant quatre habitudes de recharge",
       "link": "https://www.zdnet.fr/pratique/tech-pratique-reduisez-les-risques-dincendie-induits-par-les-cables-usb-endommages-en-changeant-quatre-habitudes-de-recharge-509535.htm#xtor=123456",
       "date": "mer, 09 Déc 2026 18:00:05 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Test ESR 25W Cyclone charging pad : ce chargeur sans fil préserve la batterie de votre smartphone",
-      "link": "https://www.zdnet.fr/guide-achat/test-esr-25w-cyclone-charging-pad-ce-chargeur-sans-fil-preserve-la-batterie-de-votre-smartphone-509457.htm#xtor=123456",
-      "date": "mar, 08 Déc 2026 22:00:50 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Tech pratique : comment choisir le bon câble USB-C en 7 étapes simples",
-      "link": "https://www.zdnet.fr/guide-achat/tech-pratique-comment-choisir-le-bon-cable-usb-c-en-7-etapes-simples-509426.htm#xtor=123456",
-      "date": "mar, 08 Déc 2026 18:32:03 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -50,7 +50,7 @@
       "sources_count": 3
     },
     {
-      "title": "Dario Amodeï , personnalité de l’année 2026 de TIME",
+      "title": "Dario Amodei, personnalité de l’année 2026 de TIME",
       "link": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
       "date": "Thu, 10 Dec 2026 16:07:54 +0000",
       "source": "Silicon.fr",
@@ -66,33 +66,33 @@
       "sources_count": 3
     },
     {
-      "title": "Shadow IA : un utilisateur sur deux opère encore hors cadre",
-      "link": "https://www.silicon.fr/workspace-1376/shadow-ia-un-utilisateur-sur-deux-hors-cadre-selon-ipsos-bva-231033",
-      "date": "Thu, 10 Dec 2026 12:45:52 +0000",
+      "title": "OpenAI s’implante à Shanghai pour préparer son virage matériel",
+      "link": "https://www.silicon.fr/business-1367/openai-simplante-a-shanghai-pour-preparer-son-virage-materiel-231084",
+      "date": "Fri, 11 Dec 2026 13:37:37 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
-      "link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-terraform-cyberattaque-231028",
-      "date": "Thu, 10 Dec 2026 12:34:25 +0000",
+      "title": "AutomationBench, une synthèse des défauts des benchmarks agentiques",
+      "link": "https://www.silicon.fr/data-ia-1372/automationbench-benchmark-ia-agentique-231076",
+      "date": "Fri, 11 Dec 2026 13:00:16 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
-      "link": "https://www.silicon.fr/cybersecurite-1371/resilience-numerique-premier-label-irn-pour-la-caisse-des-231027",
-      "date": "Thu, 10 Dec 2026 11:45:57 +0000",
+      "title": "Données de santé : la CNIL autorise l’entrepôt de Vivalto Santé",
+      "link": "https://www.silicon.fr/cloud-1370/donnees-de-sante-la-cnil-autorise-l-entrepot-de-vivalto-231080",
+      "date": "Fri, 11 Dec 2026 11:33:02 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Des USA au Japon, le trafic aérien tributaire des pannes IT",
-      "link": "https://www.silicon.fr/business-1367/trafic-aerien-pannes-it-faa-231012",
-      "date": "Thu, 10 Dec 2026 11:05:11 +0000",
+      "title": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-accord-en-cmp-pour-transposer-nis-2-dora-et-231078",
+      "date": "Fri, 11 Dec 2026 11:30:28 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
