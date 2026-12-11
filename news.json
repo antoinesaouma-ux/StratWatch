@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:56:02.210621+00:00",
+  "updated": "2026-12-11T03:59:50.123782+00:00",
   "news": [
     {
       "title": "Tech pratique : réduisez les risques d’incendie induits par les câbles USB endommagés en changeant quatre habitudes de recharge",
@@ -26,73 +26,73 @@
       "sources_count": 3
     },
     {
-      "title": "Test Baseus PicoGo AM72 : enfin une batterie autonome bien conçue pour voyager avec l’iPhone Duo",
-      "link": "https://www.zdnet.fr/guide-achat/test-baseus-picogo-am72-enfin-une-batterie-autonome-bien-concue-pour-voyager-avec-liphone-duo-509342.htm#xtor=123456",
-      "date": "lun, 07 Déc 2026 22:00:31 +0100",
+      "title": "Test Garmin Edge Explore 3 Plus : le compteur de vélo à commandes vocales dédié aux cyclistes amateurs",
+      "link": "https://www.zdnet.fr/guide-achat/test-garmin-edge-explore-3-plus-le-compteur-de-velo-a-commandes-vocales-dedie-aux-cyclistes-amateurs-509801.htm#xtor=123456",
+      "date": "jeu, 10 Déc 2026 22:00:59 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Ordinateur pratique : comment utiliser deux systèmes d'exploitation sur un même PC",
-      "link": "https://www.zdnet.fr/pratique/ordinateur-pratique-comment-utiliser-deux-systemes-dexploitation-sur-un-meme-pc-509324.htm#xtor=123456",
-      "date": "lun, 07 Déc 2026 18:15:36 +0100",
+      "title": "Smartphone pratique : le partage de fichiers entre Android et iOS est désormais plus simple !",
+      "link": "https://www.zdnet.fr/pratique/smartphone-pratique-le-partage-de-fichiers-entre-android-et-ios-est-desormais-plus-simple-509839.htm#xtor=123456",
+      "date": "jeu, 10 Déc 2026 19:30:05 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Vous utilisez mal vos câbles USB-C : 5 erreurs (et comment les corriger)",
-      "link": "https://www.zdnet.fr/pratique/vous-nutilisez-pas-correctement-vos-cables-usb-c-5-erreurs-et-comment-les-eviter-509309.htm#xtor=123456",
-      "date": "dim, 06 Déc 2026 14:04:59 +0100",
+      "title": "Résilier son VPN : les étapes à suivre avant le prochain prélèvement",
+      "link": "https://www.zdnet.fr/guide-achat/resilier-son-vpn-les-etapes-a-suivre-avant-le-prochain-prelevement-509138.htm#xtor=123456",
+      "date": "jeu, 10 Déc 2026 14:32:24 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Moins de Mistral, plus de DeepSeek… OpenRouter, un mini-baromètre des usages de l’IA",
-      "link": "https://www.silicon.fr/data-ia-1372/openrouter-usages-ia-230999",
-      "date": "Wed, 09 Dec 2026 17:40:17 +0000",
+      "title": "Dario Amodeï , personnalité de l’année 2026 de TIME",
+      "link": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
+      "date": "Thu, 10 Dec 2026 16:07:54 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "IBM et AWS montent une équipe commune pour déployer des agents IA",
-      "link": "https://www.silicon.fr/data-ia-1372/ibm-et-aws-montent-une-equipe-commune-pour-deployer-des-231005",
-      "date": "Wed, 09 Dec 2026 15:38:34 +0000",
+      "title": "Deeptech : l’ENS-PSL et Mines Paris-PSL créent le hub iMinEns",
+      "link": "https://www.silicon.fr/emploi-formation-1373/deeptech-l-ens-psl-et-mines-paris-psl-creent-le-hub-iminens-231059",
+      "date": "Thu, 10 Dec 2026 14:24:54 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Google va installer un ordinateur quantique au MIT",
-      "link": "https://www.silicon.fr/business-1367/google-va-installer-un-ordinateur-quantique-au-mit-231000",
-      "date": "Wed, 09 Dec 2026 15:24:52 +0000",
+      "title": "Shadow IA : un utilisateur sur deux opère encore hors cadre",
+      "link": "https://www.silicon.fr/workspace-1376/shadow-ia-un-utilisateur-sur-deux-hors-cadre-selon-ipsos-bva-231033",
+      "date": "Thu, 10 Dec 2026 12:45:52 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Stellantis unifie les RH de ses 260 000 salariés avec Workday",
-      "link": "https://www.silicon.fr/workspace-1376/stellantis-unifie-les-rh-de-ses-260-000-salaries-avec-231021",
-      "date": "Thu, 10 Dec 2026 10:32:30 +0000",
+      "title": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
+      "link": "https://www.silicon.fr/cybersecurite-1371/hashicorp-terraform-cyberattaque-231028",
+      "date": "Thu, 10 Dec 2026 12:34:25 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Fuites de données : la Cnil donne six mois au fisc pour mieux protéger ses données",
-      "link": "https://www.silicon.fr/cybersecurite-1371/fuites-de-donnees-la-cnil-met-la-dgfip-en-demeure-sous-six-231019",
-      "date": "Thu, 10 Dec 2026 10:25:07 +0000",
+      "title": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
+      "link": "https://www.silicon.fr/cybersecurite-1371/resilience-numerique-premier-label-irn-pour-la-caisse-des-231027",
+      "date": "Thu, 10 Dec 2026 11:45:57 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Apple lève le sur voile son centre de R&D de Grenoble",
-      "link": "https://www.silicon.fr/business-1367/capteurs-d-iphone-apple-devoile-son-centre-de-r-d-de-231009",
-      "date": "Thu, 10 Dec 2026 10:10:47 +0000",
+      "title": "Des USA au Japon, le trafic aérien tributaire des pannes IT",
+      "link": "https://www.silicon.fr/business-1367/trafic-aerien-pannes-it-faa-231012",
+      "date": "Thu, 10 Dec 2026 11:05:11 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
