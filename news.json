@@ -1,26 +1,34 @@
 {
-  "updated": "2026-12-15T02:57:53.337794+00:00",
+  "updated": "2026-12-15T22:34:34.871134+00:00",
   "news": [
     {
-      "title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
-      "link": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=123456",
-      "date": "ven, 11 Déc 2026 18:25:28 +0100",
+      "title": "Mibro GS Explorer S : une montre outdoor à 150 euros peut-elle remplacer l'Apple Watch ?",
+      "link": "https://www.zdnet.fr/guide-achat/mibro-gs-explorer-s-une-montre-outdoor-a-150-euros-peut-elle-remplacer-lapple-watch-509979.htm#xtor=123456",
+      "date": "mar, 15 Déc 2026 22:02:14 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "eSIM de voyage : comment recevoir vos codes de connexion par SMS à l’étranger ?",
-      "link": "https://www.zdnet.fr/guide-achat/esim-de-voyage-comment-recevoir-vos-codes-de-connexion-par-sms-a-letranger-509435.htm#xtor=123456",
-      "date": "ven, 11 Déc 2026 14:30:22 +0100",
+      "title": "Test Bluetti Elite 300 : la « plus petite » centrale électrique de 3 kWh au monde présente un inconvénient majeur",
+      "link": "https://www.zdnet.fr/guide-achat/test-du-bluetti-elite-300-la-plus-petite-centrale-electrique-de-3-kwh-au-monde-presente-un-inconvenient-majeur-509890.htm#xtor=123456",
+      "date": "mar, 15 Déc 2026 18:01:47 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Bose Noise Cancelling Wired Earbuds : la réduction de bruit sans batterie ni Bluetooth",
-      "link": "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=123456",
-      "date": "sam, 12 Déc 2026 10:18:46 +0100",
+      "title": "J'ai testé la nouvelle distribution Debian FyshOS : elle est rapide, et amusante (oui !)",
+      "link": "https://www.zdnet.fr/pratique/jai-teste-la-nouvelle-distribution-debian-fyshos-elle-est-rapide-et-amusante-oui-510205.htm#xtor=123456",
+      "date": "mar, 15 Déc 2026 16:14:54 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Votre connexion Bluetooth est instable ? Voici 3 astuces que j'utilise pour garantir une connexion stable, chez moi comme dans les lieux publics",
+      "link": "https://www.zdnet.fr/pratique/votre-connexion-bluetooth-est-instable-voici-3-astuces-que-jutilise-pour-garantir-une-connexion-stable-chez-moi-comme-dans-les-lieux-publics-510161.htm#xtor=123456",
+      "date": "mar, 15 Déc 2026 11:06:22 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
@@ -42,10 +50,34 @@
       "sources_count": 3
     },
     {
-      "title": "Test Garmin Edge Explore 3 Plus : le compteur de vélo à commandes vocales dédié aux cyclistes amateurs",
-      "link": "https://www.zdnet.fr/guide-achat/test-garmin-edge-explore-3-plus-le-compteur-de-velo-a-commandes-vocales-dedie-aux-cyclistes-amateurs-509801.htm#xtor=123456",
-      "date": "jeu, 10 Déc 2026 22:00:59 +0100",
-      "source": "ZDNet FR",
+      "title": "Abus de position dominante :  Meta condamné à 275 millions €",
+      "link": "https://www.silicon.fr/business-1367/l-autorite-de-la-concurrence-inflige-275-millions-e-a-meta-231171",
+      "date": "Tue, 15 Dec 2026 16:37:38 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
+      "date": "Tue, 15 Dec 2026 16:19:43 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Face à Anthropic et OpenAI, des cryptologues français haussent le ton",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cryptologues-francais-anthropic-openai-231152",
+      "date": "Tue, 15 Dec 2026 15:02:29 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "77 % des DAF surpris par le coût des agents IA",
+      "link": "https://www.silicon.fr/business-1367/bain-company-77-des-daf-surpris-par-le-cout-des-agents-ia-231161",
+      "date": "Tue, 15 Dec 2026 14:06:15 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
@@ -61,38 +93,6 @@
       "title": "DSec : DeepSeek loge jusqu’à 3 200 bacs à sable par serveur",
       "link": "https://www.silicon.fr/data-ia-1372/dsec-deepseek-loge-jusqu-a-3-200-bacs-a-sable-par-serveur-231146",
       "date": "Mon, 14 Dec 2026 16:24:26 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "IA dans l’État : L’Assistant décolle, d’autres chantiers patinent",
-      "link": "https://www.silicon.fr/data-ia-1372/ia-dans-l-etat-l-assistant-decolle-d-autres-chantiers-231143",
-      "date": "Mon, 14 Dec 2026 16:00:31 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Enjoints au blocage, les DNS publics réagissent en ordre dispersé",
-      "link": "https://www.silicon.fr/business-1367/dns-public-blocage-cisco-cloudflare-google-231121",
-      "date": "Mon, 14 Dec 2026 15:39:10 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
-      "link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
-      "date": "Mon, 14 Dec 2026 13:56:15 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "L’IA propulse le marché des serveurs à 227,6 milliards $",
-      "link": "https://www.silicon.fr/cloud-1370/serveurs-le-marche-bondit-a-227-6-milliards-selon-idc-231120",
-      "date": "Mon, 14 Dec 2026 11:50:48 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
