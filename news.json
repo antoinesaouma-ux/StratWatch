@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:51:15.003157+00:00",
+  "updated": "2026-12-15T02:57:53.337794+00:00",
   "news": [
     {
       "title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
@@ -26,6 +26,22 @@
       "sources_count": 3
     },
     {
+      "title": "Supernova Launcher : le digne héritier de Nova sur Android, gratuit et sans pistage",
+      "link": "https://www.zdnet.fr/pratique/supernova-launcher-le-digne-heritier-de-nova-sur-android-gratuit-et-sans-pistage-509790.htm#xtor=123456",
+      "date": "lun, 14 Déc 2026 18:00:56 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Test Baseus X1 Pro : Faut-il acheter cette caméra solaire 3K sans abonnement ?",
+      "link": "https://www.zdnet.fr/guide-achat/test-baseus-x1-pro-faut-il-acheter-cette-camera-solaire-3k-sans-abonnement-509557.htm#xtor=123456",
+      "date": "lun, 14 Déc 2026 10:37:23 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
       "title": "Test Garmin Edge Explore 3 Plus : le compteur de vélo à commandes vocales dédié aux cyclistes amateurs",
       "link": "https://www.zdnet.fr/guide-achat/test-garmin-edge-explore-3-plus-le-compteur-de-velo-a-commandes-vocales-dedie-aux-cyclistes-amateurs-509801.htm#xtor=123456",
       "date": "jeu, 10 Déc 2026 22:00:59 +0100",
@@ -34,65 +50,49 @@
       "sources_count": 3
     },
     {
-      "title": "Smartphone pratique : le partage de fichiers entre Android et iOS est désormais plus simple !",
-      "link": "https://www.zdnet.fr/pratique/smartphone-pratique-le-partage-de-fichiers-entre-android-et-ios-est-desormais-plus-simple-509839.htm#xtor=123456",
-      "date": "jeu, 10 Déc 2026 19:30:05 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Résilier son VPN : les étapes à suivre avant le prochain prélèvement",
-      "link": "https://www.zdnet.fr/guide-achat/resilier-son-vpn-les-etapes-a-suivre-avant-le-prochain-prelevement-509138.htm#xtor=123456",
-      "date": "jeu, 10 Déc 2026 14:32:24 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Dario Amodei, personnalité de l’année 2026 de TIME",
-      "link": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
-      "date": "Thu, 10 Dec 2026 16:07:54 +0000",
+      "title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
+      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
+      "date": "Mon, 14 Dec 2026 16:44:55 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Deeptech : l’ENS-PSL et Mines Paris-PSL créent le hub iMinEns",
-      "link": "https://www.silicon.fr/emploi-formation-1373/deeptech-l-ens-psl-et-mines-paris-psl-creent-le-hub-iminens-231059",
-      "date": "Thu, 10 Dec 2026 14:24:54 +0000",
+      "title": "DSec : DeepSeek loge jusqu’à 3 200 bacs à sable par serveur",
+      "link": "https://www.silicon.fr/data-ia-1372/dsec-deepseek-loge-jusqu-a-3-200-bacs-a-sable-par-serveur-231146",
+      "date": "Mon, 14 Dec 2026 16:24:26 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "OpenAI s’implante à Shanghai pour préparer son virage matériel",
-      "link": "https://www.silicon.fr/business-1367/openai-simplante-a-shanghai-pour-preparer-son-virage-materiel-231084",
-      "date": "Fri, 11 Dec 2026 13:37:37 +0000",
+      "title": "IA dans l’État : L’Assistant décolle, d’autres chantiers patinent",
+      "link": "https://www.silicon.fr/data-ia-1372/ia-dans-l-etat-l-assistant-decolle-d-autres-chantiers-231143",
+      "date": "Mon, 14 Dec 2026 16:00:31 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "AutomationBench, une synthèse des défauts des benchmarks agentiques",
-      "link": "https://www.silicon.fr/data-ia-1372/automationbench-benchmark-ia-agentique-231076",
-      "date": "Fri, 11 Dec 2026 13:00:16 +0000",
+      "title": "Enjoints au blocage, les DNS publics réagissent en ordre dispersé",
+      "link": "https://www.silicon.fr/business-1367/dns-public-blocage-cisco-cloudflare-google-231121",
+      "date": "Mon, 14 Dec 2026 15:39:10 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Données de santé : la CNIL autorise l’entrepôt de Vivalto Santé",
-      "link": "https://www.silicon.fr/cloud-1370/donnees-de-sante-la-cnil-autorise-l-entrepot-de-vivalto-231080",
-      "date": "Fri, 11 Dec 2026 11:33:02 +0000",
+      "title": "DORA : BNP Paribas fait de la sauvegarde un pilier de sa résilience",
+      "link": "https://www.silicon.fr/data-ia-1372/dora-bnp-paribas-fait-de-la-sauvegarde-un-pilier-de-sa-resilience-231124",
+      "date": "Mon, 14 Dec 2026 13:56:15 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
     {
-      "title": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-accord-en-cmp-pour-transposer-nis-2-dora-et-231078",
-      "date": "Fri, 11 Dec 2026 11:30:28 +0000",
+      "title": "L’IA propulse le marché des serveurs à 227,6 milliards $",
+      "link": "https://www.silicon.fr/cloud-1370/serveurs-le-marche-bondit-a-227-6-milliards-selon-idc-231120",
+      "date": "Mon, 14 Dec 2026 11:50:48 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
