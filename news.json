@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:34:34.871134+00:00",
+  "updated": "2026-12-16T10:00:15.218050+00:00",
   "news": [
     {
       "title": "Mibro GS Explorer S : une montre outdoor à 150 euros peut-elle remplacer l'Apple Watch ?",
@@ -50,6 +50,14 @@
       "sources_count": 3
     },
     {
+      "title": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
+      "link": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
+      "date": "Wed, 16 Dec 2026 08:39:56 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
       "title": "Abus de position dominante :  Meta condamné à 275 millions €",
       "link": "https://www.silicon.fr/business-1367/l-autorite-de-la-concurrence-inflige-275-millions-e-a-meta-231171",
       "date": "Tue, 15 Dec 2026 16:37:38 +0000",
@@ -85,14 +93,6 @@
       "title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
       "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
       "date": "Mon, 14 Dec 2026 16:44:55 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "DSec : DeepSeek loge jusqu’à 3 200 bacs à sable par serveur",
-      "link": "https://www.silicon.fr/data-ia-1372/dsec-deepseek-loge-jusqu-a-3-200-bacs-a-sable-par-serveur-231146",
-      "date": "Mon, 14 Dec 2026 16:24:26 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
