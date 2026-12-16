@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T10:00:15.218050+00:00",
+  "updated": "2026-12-16T20:04:58.111675+00:00",
   "news": [
+    {
+      "title": "J'ai testé l'impressionnant agent « Skydive » d'OpenAI : il est rapide, d'une fougue démesurée et coute un bras",
+      "link": "https://www.zdnet.fr/pratique/jai-teste-limpressionnant-agent-skydive-dopenai-il-est-rapide-dune-fougue-demesuree-et-coute-un-bras-510287.htm#xtor=123456",
+      "date": "mer, 16 Déc 2026 12:02:34 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Mibro GS Explorer S : une montre outdoor à 150 euros peut-elle remplacer l'Apple Watch ?",
       "link": "https://www.zdnet.fr/guide-achat/mibro-gs-explorer-s-une-montre-outdoor-a-150-euros-peut-elle-remplacer-lapple-watch-509979.htm#xtor=123456",
@@ -42,10 +50,34 @@
       "sources_count": 3
     },
     {
-      "title": "Test Baseus X1 Pro : Faut-il acheter cette caméra solaire 3K sans abonnement ?",
-      "link": "https://www.zdnet.fr/guide-achat/test-baseus-x1-pro-faut-il-acheter-cette-camera-solaire-3k-sans-abonnement-509557.htm#xtor=123456",
-      "date": "lun, 14 Déc 2026 10:37:23 +0100",
-      "source": "ZDNet FR",
+      "title": "Les bots génèrent 60 % des requêtes HTML en 2026",
+      "link": "https://www.silicon.fr/cloud-1370/cloudflare-radar-2026-les-bots-generent-60-des-requetes-html-231205",
+      "date": "Wed, 16 Dec 2026 16:55:00 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "ARTEX, ce framework offensif devenu symbole des attaques agentiques",
+      "link": "https://www.silicon.fr/cybersecurite-1371/artex-frameworks-offensifs-autonomes-231193",
+      "date": "Wed, 16 Dec 2026 16:13:53 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Thales lance S3NS en Allemagne",
+      "link": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
+      "date": "Wed, 16 Dec 2026 12:55:51 +0000",
+      "source": "Silicon.fr",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Grève chez OVHcloud : la mobilisation s’étend à trois datacenters",
+      "link": "https://www.silicon.fr/business-1367/greve-chez-ovhcloud-la-mobilisation-setend-a-trois-datacenters-231189",
+      "date": "Wed, 16 Dec 2026 12:11:13 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
@@ -61,38 +93,6 @@
       "title": "Abus de position dominante :  Meta condamné à 275 millions €",
       "link": "https://www.silicon.fr/business-1367/l-autorite-de-la-concurrence-inflige-275-millions-e-a-meta-231171",
       "date": "Tue, 15 Dec 2026 16:37:38 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-      "date": "Tue, 15 Dec 2026 16:19:43 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Face à Anthropic et OpenAI, des cryptologues français haussent le ton",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cryptologues-francais-anthropic-openai-231152",
-      "date": "Tue, 15 Dec 2026 15:02:29 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "77 % des DAF surpris par le coût des agents IA",
-      "link": "https://www.silicon.fr/business-1367/bain-company-77-des-daf-surpris-par-le-cout-des-agents-ia-231161",
-      "date": "Tue, 15 Dec 2026 14:06:15 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
-      "link": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
-      "date": "Mon, 14 Dec 2026 16:44:55 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
