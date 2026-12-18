@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T16:32:05.390438+00:00",
+  "updated": "2026-12-18T20:52:33.018499+00:00",
   "news": [
+    {
+      "title": "Applications Android oubliées : 2 méthodes rapides pour faire le tri sans risque (et une alternative)",
+      "link": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=123456",
+      "date": "ven, 18 Déc 2026 18:26:30 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "J'utilise cette application Android gratuite pour masquer ma véritable adresse e-mail et bloquer les spams",
       "link": "https://www.zdnet.fr/guide-achat/jutilise-cette-application-android-gratuite-pour-masquer-ma-veritable-adresse-e-mail-et-bloquer-les-spams-510358.htm#xtor=123456",
@@ -26,14 +34,6 @@
       "sources_count": 3
     },
     {
-      "title": "Test Bluetti Elite 300 : la « plus petite » centrale électrique de 3 kWh au monde présente un inconvénient majeur",
-      "link": "https://www.zdnet.fr/guide-achat/test-du-bluetti-elite-300-la-plus-petite-centrale-electrique-de-3-kwh-au-monde-presente-un-inconvenient-majeur-509890.htm#xtor=123456",
-      "date": "mar, 15 Déc 2026 18:01:47 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
       "title": "Vous souhaitez utiliser une IA locale légère ? Cette distribution Linux ne nécessite pas de carte graphique",
       "link": "https://www.zdnet.fr/pratique/vous-souhaitez-utiliser-une-ia-locale-legere-cette-distribution-linux-ne-necessite-pas-de-carte-graphique-510463.htm#xtor=123456",
       "date": "jeu, 17 Déc 2026 22:00:20 +0100",
@@ -46,6 +46,14 @@
       "link": "https://www.zdnet.fr/pratique/ne-jetez-pas-tout-de-suite-votre-ancien-ssd-comment-le-reformater-et-lui-donner-une-nouvelle-vie-510460.htm#xtor=123456",
       "date": "jeu, 17 Déc 2026 18:00:24 +0100",
       "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "5 questions pratiques que l’IA a posées en 2026",
+      "link": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
+      "date": "Fri, 18 Dec 2026 17:58:16 +0000",
+      "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
     },
@@ -85,14 +93,6 @@
       "title": "Cloudflare va installer sa plateforme chez des clients « souverains »",
       "link": "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
       "date": "Fri, 18 Dec 2026 12:00:49 +0000",
-      "source": "Silicon.fr",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "RGAA 5 : l’État publie une bêta qui durcit la conformité",
-      "link": "https://www.silicon.fr/business-1367/rgaa-5-l-etat-publie-une-beta-qui-durcit-la-conformite-231252",
-      "date": "Fri, 18 Dec 2026 11:50:22 +0000",
       "source": "Silicon.fr",
       "fiabilite": "élevée",
       "sources_count": 3
