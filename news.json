@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T20:52:33.018499+00:00",
+  "updated": "2026-12-18T23:58:49.794526+00:00",
   "news": [
+    {
+      "title": "Tests SSD externes : pourquoi les modèles USB4 ne sont pas toujours les plus réactifs en écriture",
+      "link": "https://www.zdnet.fr/pratique/tests-ssd-externes-pourquoi-les-modeles-usb4-ne-sont-pas-toujours-les-plus-reactifs-en-ecriture-510580.htm#xtor=123456",
+      "date": "ven, 18 Déc 2026 22:00:06 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Applications Android oubliées : 2 méthodes rapides pour faire le tri sans risque (et une alternative)",
       "link": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=123456",
@@ -21,14 +29,6 @@
       "title": "J'ai testé l'impressionnant agent « Skydive » d'OpenAI : il est rapide, d'une fougue démesurée et coute un bras",
       "link": "https://www.zdnet.fr/pratique/jai-teste-limpressionnant-agent-skydive-dopenai-il-est-rapide-dune-fougue-demesuree-et-coute-un-bras-510287.htm#xtor=123456",
       "date": "mer, 16 Déc 2026 12:02:34 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Mibro GS Explorer S : une montre outdoor à 150 euros peut-elle remplacer l'Apple Watch ?",
-      "link": "https://www.zdnet.fr/guide-achat/mibro-gs-explorer-s-une-montre-outdoor-a-150-euros-peut-elle-remplacer-lapple-watch-509979.htm#xtor=123456",
-      "date": "mar, 15 Déc 2026 22:02:14 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
