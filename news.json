@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:43:46.092802+00:00",
+  "updated": "2026-12-19T15:15:08.458105+00:00",
   "news": [
     {
       "title": "Tests SSD externes : pourquoi les modèles USB4 ne sont pas toujours les plus réactifs en écriture",
@@ -18,6 +18,22 @@
       "sources_count": 3
     },
     {
+      "title": "Foqos : l'appli gratuite et open source qui bloque vos applications distrayantes sur iPhone",
+      "link": "https://www.zdnet.fr/pratique/foqos-lappli-gratuite-et-open-source-qui-bloque-vos-applications-distrayantes-sur-iphone-510402.htm#xtor=123456",
+      "date": "sam, 19 Déc 2026 14:01:10 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Derniers e-mails avant les vacances (ou retour de congés en janvier) : laissez Gemini rédiger vos messages Gmail pour économiser votre énergie",
+      "link": "https://www.zdnet.fr/pratique/derniers-e-mails-avant-les-vacances-ou-retour-de-conges-en-janvier-laissez-gemini-rediger-vos-messages-gmail-pour-economiser-votre-energie-509666.htm#xtor=123456",
+      "date": "sam, 19 Déc 2026 13:10:16 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
       "title": "Long trajet pour les vacances ? Les 10 réglages Google Maps à modifier dès maintenant",
       "link": "https://www.zdnet.fr/pratique/long-trajet-pour-les-vacances-les-10-reglages-google-maps-a-modifier-des-maintenant-509644.htm#xtor=123456",
       "date": "sam, 19 Déc 2026 10:28:44 +0100",
@@ -26,25 +42,9 @@
       "sources_count": 3
     },
     {
-      "title": "J'utilise cette application Android gratuite pour masquer ma véritable adresse e-mail et bloquer les spams",
-      "link": "https://www.zdnet.fr/guide-achat/jutilise-cette-application-android-gratuite-pour-masquer-ma-veritable-adresse-e-mail-et-bloquer-les-spams-510358.htm#xtor=123456",
-      "date": "mer, 16 Déc 2026 22:00:18 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
       "title": "Vous souhaitez utiliser une IA locale légère ? Cette distribution Linux ne nécessite pas de carte graphique",
       "link": "https://www.zdnet.fr/pratique/vous-souhaitez-utiliser-une-ia-locale-legere-cette-distribution-linux-ne-necessite-pas-de-carte-graphique-510463.htm#xtor=123456",
       "date": "jeu, 17 Déc 2026 22:00:20 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Ne jetez pas tout de suite votre ancien SSD : comment le reformater et lui donner une nouvelle vie",
-      "link": "https://www.zdnet.fr/pratique/ne-jetez-pas-tout-de-suite-votre-ancien-ssd-comment-le-reformater-et-lui-donner-une-nouvelle-vie-510460.htm#xtor=123456",
-      "date": "jeu, 17 Déc 2026 18:00:24 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
