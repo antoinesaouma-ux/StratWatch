@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-20T07:19:06.589680+00:00",
+  "updated": "2026-12-20T13:54:37.272074+00:00",
   "news": [
-    {
-      "title": "Tests SSD externes : pourquoi les modèles USB4 ne sont pas toujours les plus réactifs en écriture",
-      "link": "https://www.zdnet.fr/pratique/tests-ssd-externes-pourquoi-les-modeles-usb4-ne-sont-pas-toujours-les-plus-reactifs-en-ecriture-510580.htm#xtor=123456",
-      "date": "ven, 18 Déc 2026 22:00:06 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Applications Android oubliées : 2 méthodes rapides pour faire le tri sans risque (et une alternative)",
-      "link": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=123456",
-      "date": "ven, 18 Déc 2026 18:26:30 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
     {
       "title": "Foqos : l'appli gratuite et open source qui bloque vos applications distrayantes sur iPhone",
       "link": "https://www.zdnet.fr/pratique/foqos-lappli-gratuite-et-open-source-qui-bloque-vos-applications-distrayantes-sur-iphone-510402.htm#xtor=123456",
@@ -42,9 +26,25 @@
       "sources_count": 3
     },
     {
-      "title": "Vous souhaitez utiliser une IA locale légère ? Cette distribution Linux ne nécessite pas de carte graphique",
-      "link": "https://www.zdnet.fr/pratique/vous-souhaitez-utiliser-une-ia-locale-legere-cette-distribution-linux-ne-necessite-pas-de-carte-graphique-510463.htm#xtor=123456",
-      "date": "jeu, 17 Déc 2026 22:00:20 +0100",
+      "title": "Ce routeur d'extérieur pourrait éviter à votre petite entreprise sa prochaine panne d'Internet",
+      "link": "https://www.zdnet.fr/guide-achat/ce-routeur-dexterieur-pourrait-eviter-a-votre-petite-entreprise-sa-prochaine-panne-dinternet-510516.htm#xtor=123456",
+      "date": "dim, 20 Déc 2026 14:01:35 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Android Auto dans une vieille voiture : le cadeau malin (à moins de 20 €) pour moderniser le tableau de bord de vos parents",
+      "link": "https://www.zdnet.fr/pratique/android-auto-dans-une-vieille-voiture-le-cadeau-malin-a-moins-de-20-e-pour-moderniser-le-tableau-de-bord-de-vos-parents-509634.htm#xtor=123456",
+      "date": "dim, 20 Déc 2026 13:10:15 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "Niri sur LumaOS : la mosaïque de fenêtres enfin accessible aux débutants sous Linux",
+      "link": "https://www.zdnet.fr/pratique/niri-sur-lumaos-la-mosaique-de-fenetres-enfin-accessible-aux-debutants-sous-linux-510525.htm#xtor=123456",
+      "date": "dim, 20 Déc 2026 09:01:13 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
