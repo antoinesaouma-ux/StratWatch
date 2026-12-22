@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T12:16:45.172327+00:00",
+  "updated": "2026-12-22T19:43:59.946178+00:00",
   "news": [
+    {
+      "title": "Un vieux PC qui dort dans un placard (ou des objets connectés sous le sapin) ? Créez une maison connectée open source et gratuite avec Home Assistant OS",
+      "link": "https://www.zdnet.fr/pratique/un-vieux-pc-qui-dort-dans-un-placard-ou-des-objets-connectes-sous-le-sapin-creez-une-maison-connectee-open-source-et-gratuite-avec-home-assistant-os-509647.htm#xtor=123456",
+      "date": "mar, 22 Déc 2026 18:10:43 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "IA locale sur PC et Mac, pourquoi la mémoire compte autant que votre GPU Nvidia",
+      "link": "https://www.zdnet.fr/pratique/ia-locale-sur-pc-et-mac-pourquoi-la-memoire-compte-autant-que-votre-gpu-nvidia-510770.htm#xtor=123456",
+      "date": "mar, 22 Déc 2026 14:39:12 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Vieil iPad ou tablette Android remplacé à Noël ? Transformez-le en centre de contrôle domotique pour toute la maison",
       "link": "https://www.zdnet.fr/pratique/vieil-ipad-ou-tablette-android-remplace-a-noel-transformez-le-en-centre-de-controle-domotique-pour-toute-la-maison-509658.htm#xtor=123456",
@@ -29,22 +45,6 @@
       "title": "Ce routeur d'extérieur pourrait éviter à votre petite entreprise sa prochaine panne d'Internet",
       "link": "https://www.zdnet.fr/guide-achat/ce-routeur-dexterieur-pourrait-eviter-a-votre-petite-entreprise-sa-prochaine-panne-dinternet-510516.htm#xtor=123456",
       "date": "dim, 20 Déc 2026 14:01:35 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Android Auto dans une vieille voiture : le cadeau malin (à moins de 20 €) pour moderniser le tableau de bord de vos parents",
-      "link": "https://www.zdnet.fr/pratique/android-auto-dans-une-vieille-voiture-le-cadeau-malin-a-moins-de-20-e-pour-moderniser-le-tableau-de-bord-de-vos-parents-509634.htm#xtor=123456",
-      "date": "dim, 20 Déc 2026 13:10:15 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Niri sur LumaOS : la mosaïque de fenêtres enfin accessible aux débutants sous Linux",
-      "link": "https://www.zdnet.fr/pratique/niri-sur-lumaos-la-mosaique-de-fenetres-enfin-accessible-aux-debutants-sous-linux-510525.htm#xtor=123456",
-      "date": "dim, 20 Déc 2026 09:01:13 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
