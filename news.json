@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T19:43:59.946178+00:00",
+  "updated": "2026-12-23T00:01:07.750966+00:00",
   "news": [
+    {
+      "title": "Sur la route des fêtes avec Android Auto : 4 réglages indispensables à activer avant le départ",
+      "link": "https://www.zdnet.fr/pratique/sur-la-route-des-fetes-avec-android-auto-4-reglages-indispensables-a-activer-avant-le-depart-509649.htm#xtor=123456",
+      "date": "mar, 22 Déc 2026 22:10:39 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Un vieux PC qui dort dans un placard (ou des objets connectés sous le sapin) ? Créez une maison connectée open source et gratuite avec Home Assistant OS",
       "link": "https://www.zdnet.fr/pratique/un-vieux-pc-qui-dort-dans-un-placard-ou-des-objets-connectes-sous-le-sapin-creez-une-maison-connectee-open-source-et-gratuite-avec-home-assistant-os-509647.htm#xtor=123456",
@@ -37,14 +45,6 @@
       "title": "Sauver un vieux PC familial à Noël : les 5 distributions Linux les plus polyvalentes à installer dès maintenant",
       "link": "https://www.zdnet.fr/pratique/sauver-un-vieux-pc-familial-a-noel-les-5-distributions-linux-les-plus-polyvalentes-a-installer-des-maintenant-509662.htm#xtor=123456",
       "date": "dim, 20 Déc 2026 18:10:17 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Ce routeur d'extérieur pourrait éviter à votre petite entreprise sa prochaine panne d'Internet",
-      "link": "https://www.zdnet.fr/guide-achat/ce-routeur-dexterieur-pourrait-eviter-a-votre-petite-entreprise-sa-prochaine-panne-dinternet-510516.htm#xtor=123456",
-      "date": "dim, 20 Déc 2026 14:01:35 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
