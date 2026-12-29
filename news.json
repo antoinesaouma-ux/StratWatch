@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T10:12:32.305871+00:00",
+  "updated": "2026-12-29T18:23:48.916726+00:00",
   "news": [
+    {
+      "title": "Projets perso de fin d'année : 7 techniques de programmation IA pour passer du simple « vibe coding » au niveau pro en 2027",
+      "link": "https://www.zdnet.fr/pratique/projets-perso-de-fin-dannee-7-techniques-de-programmation-ia-pour-passer-du-simple-vibe-coding-au-niveau-pro-en-2027-509661.htm#xtor=123456",
+      "date": "mar, 29 Déc 2026 18:10:17 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "12 projets que j'ai développés en collaboration avec Claude et Codex en 2026, dont ma boutique Etsy",
+      "link": "https://www.zdnet.fr/pratique/12-projets-que-jai-developpes-en-collaboration-avec-claude-et-codex-en-2026-dont-ma-boutique-etsy-510188.htm#xtor=123456",
+      "date": "mar, 29 Déc 2026 14:00:40 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "Nouveau smartphone Android ? Transformez-le en labo scientifique avec 35 outils gratuits pour épater petits et grands",
       "link": "https://www.zdnet.fr/pratique/nouveau-smartphone-android-transformez-le-en-labo-scientifique-avec-35-outils-gratuits-pour-epater-petits-et-grands-509660.htm#xtor=123456",
@@ -29,22 +45,6 @@
       "title": "Nouvel iPhone sous le sapin : activez le DNS privé en 2 minutes pour blinder la sécurité de vos proches",
       "link": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=123456",
       "date": "dim, 27 Déc 2026 18:10:24 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Apple iPhone Duo vs Samsung Galaxy Z Fold 8 : quel pliant grand format est le plus adapté en mobilité ?",
-      "link": "https://www.zdnet.fr/guide-achat/apple-iphone-duo-vs-samsung-galaxy-z-fold-8-quel-pliant-grand-format-est-le-plus-adapte-en-mobilite-510939.htm#xtor=123456",
-      "date": "dim, 27 Déc 2026 14:01:49 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Bonnes résolutions 2027 : automatisez votre routine avec les « actions programmées » de Gemini (et les 15 idées à tester pendant les vacances)",
-      "link": "https://www.zdnet.fr/pratique/bonnes-resolutions-2027-automatisez-votre-routine-avec-les-actions-programmees-de-gemini-et-les-15-idees-a-tester-pendant-les-vacances-509655.htm#xtor=123456",
-      "date": "dim, 27 Déc 2026 13:10:23 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
