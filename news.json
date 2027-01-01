@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T11:57:04.909154+00:00",
+  "updated": "2027-01-01T19:20:31.354740+00:00",
   "news": [
+    {
+      "title": "iPad lent pendant les fêtes ? Le grand ménage express pour éviter qu'il ne plante entre les mains des enfants",
+      "link": "https://www.zdnet.fr/pratique/ipad-lent-pendant-les-fetes-le-grand-menage-express-pour-eviter-quil-ne-plante-entre-les-mains-des-enfants-509606.htm#xtor=123456",
+      "date": "ven, 01 Jan 2027 18:10:16 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
+    {
+      "title": "PC Windows 11 au ralenti pendant les fêtes ? Le grand ménage gratuit (sans rien installer) pour lui redonner du souffle",
+      "link": "https://www.zdnet.fr/pratique/pc-windows-11-au-ralenti-pendant-les-fetes-le-grand-menage-gratuit-sans-rien-installer-pour-lui-redonner-du-souffle-509608.htm#xtor=123456",
+      "date": "ven, 01 Jan 2027 13:10:16 +0100",
+      "source": "ZDNet FR",
+      "fiabilite": "élevée",
+      "sources_count": 3
+    },
     {
       "title": "PC Windows et bonnes résolutions 2027 : 10 logiciels open source gratuits à installer d'urgence",
       "link": "https://www.zdnet.fr/pratique/pc-windows-et-bonnes-resolutions-2027-10-logiciels-open-source-gratuits-a-installer-durgence-509664.htm#xtor=123456",
@@ -13,22 +29,6 @@
       "title": "Trêve des confiseurs : créez votre propre appli de bureau sur mesure en 2 heures avec Claude (et sans savoir coder)",
       "link": "https://www.zdnet.fr/pratique/treve-des-confiseurs-creez-votre-propre-appli-de-bureau-sur-mesure-en-2-heures-avec-claude-et-sans-savoir-coder-509665.htm#xtor=123456",
       "date": "mer, 30 Déc 2026 18:10:17 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "Les 9 outils d'IA que j'ai achetés en 2026, et les 7 que je vais garder en 2027",
-      "link": "https://www.zdnet.fr/guide-achat/les-9-outils-dia-que-jai-achetes-en-2026-et-les-7-que-je-vais-garder-en-2027-510194.htm#xtor=123456",
-      "date": "mer, 30 Déc 2026 14:50:15 +0100",
-      "source": "ZDNet FR",
-      "fiabilite": "élevée",
-      "sources_count": 3
-    },
-    {
-      "title": "9 logiciels Windows 100 % gratuits à installer sur le PC de la famille (ou le vôtre) pour attaquer 2027 sans abonnement",
-      "link": "https://www.zdnet.fr/pratique/9-logiciels-windows-100-gratuits-a-installer-sur-le-pc-de-la-famille-ou-le-votre-pour-attaquer-2027-sans-abonnement-509663.htm#xtor=123456",
-      "date": "mar, 29 Déc 2026 22:10:16 +0100",
       "source": "ZDNet FR",
       "fiabilite": "élevée",
       "sources_count": 3
